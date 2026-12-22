@@ -3,7 +3,7 @@ module github.com/jjuanrivvera/slackctl
 go 1.26.12
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/itchyny/gojq v0.12.21
 	github.com/njayp/ophis v1.1.4
